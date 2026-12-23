@@ -1,0 +1,139 @@
+AuditBridge.intended : AuditBridge.IntendedStatement
+theorem AuditBridge.intended : AuditBridge.IntendedStatement :=
+@Exists.casesOn.{1} Nat
+  (fun (n : Nat) =>
+    @Exists.{1} Nat fun (m : Nat) =>
+      And (@Ne.{1} Nat n m)
+        (And (@Ne.{1} Nat (Jsp000598.centralBinom n) (Jsp000598.centralBinom m))
+          (∀ (p : Nat),
+            Jsp000598.Prime p →
+              Iff (@Dvd.dvd.{0} Nat Nat.instDvd p (Jsp000598.centralBinom n))
+                (@Dvd.dvd.{0} Nat Nat.instDvd p (Jsp000598.centralBinom m)))))
+  (fun
+      (x :
+        @Exists.{1} Nat fun (n : Nat) =>
+          @Exists.{1} Nat fun (m : Nat) =>
+            And (@Ne.{1} Nat n m)
+              (And (@Ne.{1} Nat (Jsp000598.centralBinom n) (Jsp000598.centralBinom m))
+                (∀ (p : Nat),
+                  Jsp000598.Prime p →
+                    Iff (@Dvd.dvd.{0} Nat Nat.instDvd p (Jsp000598.centralBinom n))
+                      (@Dvd.dvd.{0} Nat Nat.instDvd p (Jsp000598.centralBinom m))))) =>
+    AuditBridge.IntendedStatement)
+  Jsp000598.jsp_000598
+  fun (n : Nat)
+    (h :
+      @Exists.{1} Nat fun (m : Nat) =>
+        And (@Ne.{1} Nat n m)
+          (And (@Ne.{1} Nat (Jsp000598.centralBinom n) (Jsp000598.centralBinom m))
+            (∀ (p : Nat),
+              Jsp000598.Prime p →
+                Iff (@Dvd.dvd.{0} Nat Nat.instDvd p (Jsp000598.centralBinom n))
+                  (@Dvd.dvd.{0} Nat Nat.instDvd p (Jsp000598.centralBinom m))))) =>
+  @Exists.casesOn.{1} Nat
+    (fun (m : Nat) =>
+      And (@Ne.{1} Nat n m)
+        (And (@Ne.{1} Nat (Jsp000598.centralBinom n) (Jsp000598.centralBinom m))
+          (∀ (p : Nat),
+            Jsp000598.Prime p →
+              Iff (@Dvd.dvd.{0} Nat Nat.instDvd p (Jsp000598.centralBinom n))
+                (@Dvd.dvd.{0} Nat Nat.instDvd p (Jsp000598.centralBinom m)))))
+    (fun
+        (x :
+          @Exists.{1} Nat fun (m : Nat) =>
+            And (@Ne.{1} Nat n m)
+              (And (@Ne.{1} Nat (Jsp000598.centralBinom n) (Jsp000598.centralBinom m))
+                (∀ (p : Nat),
+                  Jsp000598.Prime p →
+                    Iff (@Dvd.dvd.{0} Nat Nat.instDvd p (Jsp000598.centralBinom n))
+                      (@Dvd.dvd.{0} Nat Nat.instDvd p (Jsp000598.centralBinom m))))) =>
+      AuditBridge.IntendedStatement)
+    h
+    fun (m : Nat)
+      (h :
+        And (@Ne.{1} Nat n m)
+          (And (@Ne.{1} Nat (Jsp000598.centralBinom n) (Jsp000598.centralBinom m))
+            (∀ (p : Nat),
+              Jsp000598.Prime p →
+                Iff (@Dvd.dvd.{0} Nat Nat.instDvd p (Jsp000598.centralBinom n))
+                  (@Dvd.dvd.{0} Nat Nat.instDvd p (Jsp000598.centralBinom m))))) =>
+    @And.casesOn.{0} (@Ne.{1} Nat n m)
+      (And (@Ne.{1} Nat (Jsp000598.centralBinom n) (Jsp000598.centralBinom m))
+        (∀ (p : Nat),
+          Jsp000598.Prime p →
+            Iff (@Dvd.dvd.{0} Nat Nat.instDvd p (Jsp000598.centralBinom n))
+              (@Dvd.dvd.{0} Nat Nat.instDvd p (Jsp000598.centralBinom m))))
+      (fun
+          (x :
+            And (@Ne.{1} Nat n m)
+              (And (@Ne.{1} Nat (Jsp000598.centralBinom n) (Jsp000598.centralBinom m))
+                (∀ (p : Nat),
+                  Jsp000598.Prime p →
+                    Iff (@Dvd.dvd.{0} Nat Nat.instDvd p (Jsp000598.centralBinom n))
+                      (@Dvd.dvd.{0} Nat Nat.instDvd p (Jsp000598.centralBinom m))))) =>
+        AuditBridge.IntendedStatement)
+      h
+      fun (hnm : @Ne.{1} Nat n m)
+        (right :
+          And (@Ne.{1} Nat (Jsp000598.centralBinom n) (Jsp000598.centralBinom m))
+            (∀ (p : Nat),
+              Jsp000598.Prime p →
+                Iff (@Dvd.dvd.{0} Nat Nat.instDvd p (Jsp000598.centralBinom n))
+                  (@Dvd.dvd.{0} Nat Nat.instDvd p (Jsp000598.centralBinom m)))) =>
+      @And.casesOn.{0} (@Ne.{1} Nat (Jsp000598.centralBinom n) (Jsp000598.centralBinom m))
+        (∀ (p : Nat),
+          Jsp000598.Prime p →
+            Iff (@Dvd.dvd.{0} Nat Nat.instDvd p (Jsp000598.centralBinom n))
+              (@Dvd.dvd.{0} Nat Nat.instDvd p (Jsp000598.centralBinom m)))
+        (fun
+            (x :
+              And (@Ne.{1} Nat (Jsp000598.centralBinom n) (Jsp000598.centralBinom m))
+                (∀ (p : Nat),
+                  Jsp000598.Prime p →
+                    Iff (@Dvd.dvd.{0} Nat Nat.instDvd p (Jsp000598.centralBinom n))
+                      (@Dvd.dvd.{0} Nat Nat.instDvd p (Jsp000598.centralBinom m)))) =>
+          AuditBridge.IntendedStatement)
+        right
+        fun (hne : @Ne.{1} Nat (Jsp000598.centralBinom n) (Jsp000598.centralBinom m))
+          (hsame :
+            ∀ (p : Nat),
+              Jsp000598.Prime p →
+                Iff (@Dvd.dvd.{0} Nat Nat.instDvd p (Jsp000598.centralBinom n))
+                  (@Dvd.dvd.{0} Nat Nat.instDvd p (Jsp000598.centralBinom m))) =>
+        @Exists.intro.{1} Nat
+          (fun (a : Nat) =>
+            @Exists.{1} Nat fun (b : Nat) =>
+              And (@Ne.{1} Nat a b)
+                (And (AuditBridge.IsCentralBinomial a)
+                  (And (AuditBridge.IsCentralBinomial b) (AuditBridge.SamePrimeDivisors a b))))
+          (Jsp000598.centralBinom n)
+          (@Exists.intro.{1} Nat
+            (fun (b : Nat) =>
+              And (@Ne.{1} Nat (Jsp000598.centralBinom n) b)
+                (And (AuditBridge.IsCentralBinomial (Jsp000598.centralBinom n))
+                  (And (AuditBridge.IsCentralBinomial b) (AuditBridge.SamePrimeDivisors (Jsp000598.centralBinom n) b))))
+            (Jsp000598.centralBinom m)
+            (@And.intro (@Ne.{1} Nat (Jsp000598.centralBinom n) (Jsp000598.centralBinom m))
+              (And (AuditBridge.IsCentralBinomial (Jsp000598.centralBinom n))
+                (And (AuditBridge.IsCentralBinomial (Jsp000598.centralBinom m))
+                  (AuditBridge.SamePrimeDivisors (Jsp000598.centralBinom n) (Jsp000598.centralBinom m))))
+              hne
+              (@And.intro (AuditBridge.IsCentralBinomial (Jsp000598.centralBinom n))
+                (And (AuditBridge.IsCentralBinomial (Jsp000598.centralBinom m))
+                  (AuditBridge.SamePrimeDivisors (Jsp000598.centralBinom n) (Jsp000598.centralBinom m)))
+                (@Exists.intro.{1} Nat
+                  (fun (n_1 : Nat) => @Eq.{1} Nat (Jsp000598.centralBinom n) (Jsp000598.centralBinom n_1)) n
+                  (@rfl.{1} Nat (Jsp000598.centralBinom n)))
+                (@And.intro (AuditBridge.IsCentralBinomial (Jsp000598.centralBinom m))
+                  (AuditBridge.SamePrimeDivisors (Jsp000598.centralBinom n) (Jsp000598.centralBinom m))
+                  (@Exists.intro.{1} Nat
+                    (fun (n : Nat) => @Eq.{1} Nat (Jsp000598.centralBinom m) (Jsp000598.centralBinom n)) m
+                    (@rfl.{1} Nat (Jsp000598.centralBinom m)))
+                  (@Iff.mp
+                    (∀ (p : Nat),
+                      Jsp000598.Prime p →
+                        Iff (@Dvd.dvd.{0} Nat Nat.instDvd p (Jsp000598.centralBinom n))
+                          (@Dvd.dvd.{0} Nat Nat.instDvd p (Jsp000598.centralBinom m)))
+                    (AuditBridge.SamePrimeDivisors (Jsp000598.centralBinom n) (Jsp000598.centralBinom m))
+                    (AuditBridge.samePrimeDivisors_iff (Jsp000598.centralBinom n) (Jsp000598.centralBinom m)) hsame)))))
+'AuditBridge.intended' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,71 @@
+Jsp000598.counterexample_87_88 : And
+  (@Ne.{1} Nat (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87)))
+    (@OfNat.ofNat.{0} Nat (nat_lit 88) (instOfNatNat (nat_lit 88))))
+  (And
+    (@Ne.{1} Nat (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87))))
+      (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 88) (instOfNatNat (nat_lit 88)))))
+    (∀ (p : Nat),
+      Jsp000598.Prime p →
+        Iff
+          (@Dvd.dvd.{0} Nat Nat.instDvd p
+            (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87)))))
+          (@Dvd.dvd.{0} Nat Nat.instDvd p
+            (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 88) (instOfNatNat (nat_lit 88)))))))
+theorem Jsp000598.counterexample_87_88 : And
+  (@Ne.{1} Nat (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87)))
+    (@OfNat.ofNat.{0} Nat (nat_lit 88) (instOfNatNat (nat_lit 88))))
+  (And
+    (@Ne.{1} Nat (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87))))
+      (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 88) (instOfNatNat (nat_lit 88)))))
+    (∀ (p : Nat),
+      Jsp000598.Prime p →
+        Iff
+          (@Dvd.dvd.{0} Nat Nat.instDvd p
+            (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87)))))
+          (@Dvd.dvd.{0} Nat Nat.instDvd p
+            (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 88) (instOfNatNat (nat_lit 88))))))) :=
+@And.intro
+  (@Ne.{1} Nat (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87)))
+    (@OfNat.ofNat.{0} Nat (nat_lit 88) (instOfNatNat (nat_lit 88))))
+  (And
+    (@Ne.{1} Nat (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87))))
+      (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 88) (instOfNatNat (nat_lit 88)))))
+    (∀ (p : Nat),
+      Jsp000598.Prime p →
+        Iff
+          (@Dvd.dvd.{0} Nat Nat.instDvd p
+            (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87)))))
+          (@Dvd.dvd.{0} Nat Nat.instDvd p
+            (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 88) (instOfNatNat (nat_lit 88)))))))
+  (@of_decide_eq_true
+    (@Ne.{1} Nat (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87)))
+      (@OfNat.ofNat.{0} Nat (nat_lit 88) (instOfNatNat (nat_lit 88))))
+    (@instDecidableNot
+      (@Eq.{1} Nat (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87)))
+        (@OfNat.ofNat.{0} Nat (nat_lit 88) (instOfNatNat (nat_lit 88))))
+      (instDecidableEqNat (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87)))
+        (@OfNat.ofNat.{0} Nat (nat_lit 88) (instOfNatNat (nat_lit 88)))))
+    (@id.{0}
+      (@Eq.{1} Bool
+        (@Decidable.decide
+          (@Ne.{1} Nat (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87)))
+            (@OfNat.ofNat.{0} Nat (nat_lit 88) (instOfNatNat (nat_lit 88))))
+          (@instDecidableNot
+            (@Eq.{1} Nat (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87)))
+              (@OfNat.ofNat.{0} Nat (nat_lit 88) (instOfNatNat (nat_lit 88))))
+            (instDecidableEqNat (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87)))
+              (@OfNat.ofNat.{0} Nat (nat_lit 88) (instOfNatNat (nat_lit 88))))))
+        Bool.true)
+      (@Eq.refl.{1} Bool Bool.true)))
+  (@And.intro
+    (@Ne.{1} Nat (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87))))
+      (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 88) (instOfNatNat (nat_lit 88)))))
+    (∀ (p : Nat),
+      Jsp000598.Prime p →
+        Iff
+          (@Dvd.dvd.{0} Nat Nat.instDvd p
+            (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87)))))
+          (@Dvd.dvd.{0} Nat Nat.instDvd p
+            (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 88) (instOfNatNat (nat_lit 88))))))
+    Jsp000598.cb87_ne_cb88 Jsp000598.same_prime_divisors)
+'Jsp000598.counterexample_87_88' depends on axioms: [propext, Quot.sound]

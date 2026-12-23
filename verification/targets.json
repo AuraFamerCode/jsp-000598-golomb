@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "project": {
+    "root": "/Users/admin/Downloads/deepminded/jsp-000598",
+    "repository": "https://github.com/AuraFamerCode/jsp-000598-golomb",
+    "commit": "743238e680dbad24104071429ffd6f628feb050b",
+    "toolchain": "leanprover/lean4:v4.34.1"
+  },
+  "problems": [
+    {
+      "id": "jsp-000598",
+      "source": "https://github.com/TheJustinSunPrize/awards/blob/main/problems/catalog-0501-0600.md#JSP-000598",
+      "requirements": [
+        {
+          "id": "central-binomial-definition",
+          "description": "Both objects are central binomial coefficients C(2n,n) = (2n)!/(n! n!) with the divisions exact at the witness indices.",
+          "targets": ["main", "counterexample", "bridge"],
+          "coverage": "full",
+          "evidence": "verification/statement-matrix.md rows 1-3; Jsp000598.centralBinom; cb87_mul; cb88_mul; AuditBridge.IsCentralBinomial"
+        },
+        {
+          "id": "distinct",
+          "description": "The two central binomial coefficients are distinct numbers (and the indices n != m).",
+          "targets": ["main", "counterexample", "bridge"],
+          "coverage": "full",
+          "evidence": "verification/statement-matrix.md row 4; Jsp000598.cb87_ne_cb88; AuditBridge.counterexample_87_88"
+        },
+        {
+          "id": "same-prime-divisors",
+          "description": "For every prime p, p divides the first coefficient if and only if p divides the second: the sets of prime divisors coincide.",
+          "targets": ["main", "counterexample", "bridge"],
+          "coverage": "full",
+          "evidence": "verification/statement-matrix.md rows 5-7; Jsp000598.same_prime_divisors; Jsp000598.finite_check; prime_dvd_cb87_le; prime_dvd_cb88_le; AuditBridge.SamePrimeDivisors"
+        },
+        {
+          "id": "positive-answer",
+          "description": "The original yes/no question is answered positively: there exist two distinct central binomial coefficients with exactly the same prime divisors.",
+          "targets": ["main", "bridge"],
+          "coverage": "full",
+          "evidence": "verification/statement-matrix.md rows 8-9; Jsp000598.jsp_000598; AuditBridge.intended"
+        },
+        {
+          "id": "finite-arithmetic",
+          "description": "Finite arithmetic: 87! * 87! * C(174,87) = 174!, 88! * 88! * C(176,88) = 176!, C(174,87) != C(176,88), and the finite prime check for p <= 176 by kernel decide.",
+          "targets": ["counterexample", "main"],
+          "coverage": "full",
+          "evidence": "verification/statement-matrix.md rows 10-12; Jsp000598.cb87_mul; cb88_mul; cb87_ne_cb88; finite_check; verification/report.md"
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "main",
+      "problem": "jsp-000598",
+      "role": "theorem",
+      "module": "Jsp000598",
+      "source": "Jsp000598.lean",
+      "declaration": "Jsp000598.jsp_000598"
+    },
+    {
+      "id": "counterexample",
+      "problem": "jsp-000598",
+      "role": "theorem",
+      "module": "Jsp000598",
+      "source": "Jsp000598.lean",
+      "declaration": "Jsp000598.counterexample_87_88"
+    },
+    {
+      "id": "bridge",
+      "problem": "jsp-000598",
+      "role": "bridge",
+      "module": "Jsp000598.AuditBridge",
+      "source": "Jsp000598/AuditBridge.lean",
+      "declaration": "AuditBridge.intended"
+    }
+  ]
+}

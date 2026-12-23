@@ -1,0 +1,125 @@
+Jsp000598.jsp_000598 : @Exists.{1} Nat fun (n : Nat) =>
+  @Exists.{1} Nat fun (m : Nat) =>
+    And (@Ne.{1} Nat n m)
+      (And (@Ne.{1} Nat (Jsp000598.centralBinom n) (Jsp000598.centralBinom m))
+        (∀ (p : Nat),
+          Jsp000598.Prime p →
+            Iff (@Dvd.dvd.{0} Nat Nat.instDvd p (Jsp000598.centralBinom n))
+              (@Dvd.dvd.{0} Nat Nat.instDvd p (Jsp000598.centralBinom m))))
+theorem Jsp000598.jsp_000598 : @Exists.{1} Nat fun (n : Nat) =>
+  @Exists.{1} Nat fun (m : Nat) =>
+    And (@Ne.{1} Nat n m)
+      (And (@Ne.{1} Nat (Jsp000598.centralBinom n) (Jsp000598.centralBinom m))
+        (∀ (p : Nat),
+          Jsp000598.Prime p →
+            Iff (@Dvd.dvd.{0} Nat Nat.instDvd p (Jsp000598.centralBinom n))
+              (@Dvd.dvd.{0} Nat Nat.instDvd p (Jsp000598.centralBinom m)))) :=
+@Exists.intro.{1} Nat
+  (fun (n : Nat) =>
+    @Exists.{1} Nat fun (m : Nat) =>
+      And (@Ne.{1} Nat n m)
+        (And (@Ne.{1} Nat (Jsp000598.centralBinom n) (Jsp000598.centralBinom m))
+          (∀ (p : Nat),
+            Jsp000598.Prime p →
+              Iff (@Dvd.dvd.{0} Nat Nat.instDvd p (Jsp000598.centralBinom n))
+                (@Dvd.dvd.{0} Nat Nat.instDvd p (Jsp000598.centralBinom m)))))
+  (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87)))
+  (@Exists.intro.{1} Nat
+    (fun (m : Nat) =>
+      And (@Ne.{1} Nat (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87))) m)
+        (And
+          (@Ne.{1} Nat (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87))))
+            (Jsp000598.centralBinom m))
+          (∀ (p : Nat),
+            Jsp000598.Prime p →
+              Iff
+                (@Dvd.dvd.{0} Nat Nat.instDvd p
+                  (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87)))))
+                (@Dvd.dvd.{0} Nat Nat.instDvd p (Jsp000598.centralBinom m)))))
+    (@OfNat.ofNat.{0} Nat (nat_lit 88) (instOfNatNat (nat_lit 88)))
+    (@And.intro
+      (@Ne.{1} Nat (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87)))
+        (@OfNat.ofNat.{0} Nat (nat_lit 88) (instOfNatNat (nat_lit 88))))
+      (And
+        (@Ne.{1} Nat (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87))))
+          (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 88) (instOfNatNat (nat_lit 88)))))
+        (∀ (p : Nat),
+          Jsp000598.Prime p →
+            Iff
+              (@Dvd.dvd.{0} Nat Nat.instDvd p
+                (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87)))))
+              (@Dvd.dvd.{0} Nat Nat.instDvd p
+                (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 88) (instOfNatNat (nat_lit 88)))))))
+      (@And.left
+        (@Ne.{1} Nat (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87)))
+          (@OfNat.ofNat.{0} Nat (nat_lit 88) (instOfNatNat (nat_lit 88))))
+        (And
+          (@Ne.{1} Nat (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87))))
+            (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 88) (instOfNatNat (nat_lit 88)))))
+          (∀ (p : Nat),
+            Jsp000598.Prime p →
+              Iff
+                (@Dvd.dvd.{0} Nat Nat.instDvd p
+                  (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87)))))
+                (@Dvd.dvd.{0} Nat Nat.instDvd p
+                  (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 88) (instOfNatNat (nat_lit 88)))))))
+        Jsp000598.counterexample_87_88)
+      (@And.intro
+        (@Ne.{1} Nat (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87))))
+          (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 88) (instOfNatNat (nat_lit 88)))))
+        (∀ (p : Nat),
+          Jsp000598.Prime p →
+            Iff
+              (@Dvd.dvd.{0} Nat Nat.instDvd p
+                (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87)))))
+              (@Dvd.dvd.{0} Nat Nat.instDvd p
+                (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 88) (instOfNatNat (nat_lit 88))))))
+        (@And.left
+          (@Ne.{1} Nat (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87))))
+            (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 88) (instOfNatNat (nat_lit 88)))))
+          (∀ (p : Nat),
+            Jsp000598.Prime p →
+              Iff
+                (@Dvd.dvd.{0} Nat Nat.instDvd p
+                  (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87)))))
+                (@Dvd.dvd.{0} Nat Nat.instDvd p
+                  (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 88) (instOfNatNat (nat_lit 88))))))
+          (@And.right
+            (@Ne.{1} Nat (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87)))
+              (@OfNat.ofNat.{0} Nat (nat_lit 88) (instOfNatNat (nat_lit 88))))
+            (And
+              (@Ne.{1} Nat (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87))))
+                (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 88) (instOfNatNat (nat_lit 88)))))
+              (∀ (p : Nat),
+                Jsp000598.Prime p →
+                  Iff
+                    (@Dvd.dvd.{0} Nat Nat.instDvd p
+                      (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87)))))
+                    (@Dvd.dvd.{0} Nat Nat.instDvd p
+                      (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 88) (instOfNatNat (nat_lit 88)))))))
+            Jsp000598.counterexample_87_88))
+        (@And.right
+          (@Ne.{1} Nat (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87))))
+            (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 88) (instOfNatNat (nat_lit 88)))))
+          (∀ (p : Nat),
+            Jsp000598.Prime p →
+              Iff
+                (@Dvd.dvd.{0} Nat Nat.instDvd p
+                  (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87)))))
+                (@Dvd.dvd.{0} Nat Nat.instDvd p
+                  (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 88) (instOfNatNat (nat_lit 88))))))
+          (@And.right
+            (@Ne.{1} Nat (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87)))
+              (@OfNat.ofNat.{0} Nat (nat_lit 88) (instOfNatNat (nat_lit 88))))
+            (And
+              (@Ne.{1} Nat (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87))))
+                (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 88) (instOfNatNat (nat_lit 88)))))
+              (∀ (p : Nat),
+                Jsp000598.Prime p →
+                  Iff
+                    (@Dvd.dvd.{0} Nat Nat.instDvd p
+                      (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 87) (instOfNatNat (nat_lit 87)))))
+                    (@Dvd.dvd.{0} Nat Nat.instDvd p
+                      (Jsp000598.centralBinom (@OfNat.ofNat.{0} Nat (nat_lit 88) (instOfNatNat (nat_lit 88)))))))
+            Jsp000598.counterexample_87_88)))))
+'Jsp000598.jsp_000598' depends on axioms: [propext, Quot.sound]

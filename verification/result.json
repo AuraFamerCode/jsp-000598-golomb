@@ -1,0 +1,374 @@
+{
+  "scope": "target_checks_only",
+  "semantic_verdict": "not_determined",
+  "preflight": {
+    "ready_for_target_checks": true,
+    "issues": [],
+    "head": "743238e680dbad24104071429ffd6f628feb050b",
+    "git_status": "?? Audit.lean\n?? Jsp000598/AuditBridge.lean",
+    "toolchain_file": "leanprover/lean4:v4.34.1",
+    "file_sha256": {
+      "Jsp000598.lean": "07e05cbd88470274be844a04ee30bf55c28e7aeeb3ae8f3581cde00fcc85d321",
+      "Jsp000598/AuditBridge.lean": "e3c554641ba9c26ded19530e381348ffb1fd8ff1891c896301a9b6ab60350e43",
+      "lake-manifest.json": "cda354370a84a033da3ecc649c1190e65268bc1f3b56e2c29e4272a0e35b06e5",
+      "lakefile.lean": null,
+      "lakefile.toml": "80ca4958e43aff64debfc86c8d02562af3e09c3b3de71fc5a68db0f516930545",
+      "lean-toolchain": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b"
+    },
+    "manual_preconditions": [
+      "isolation and resource limits established",
+      "clean source build and trusted cache provenance recorded",
+      "actual dependency SHAs match fixed evidence",
+      "tool binaries are trusted and match the pinned toolchain",
+      "all untracked inputs and module/source mappings reviewed"
+    ],
+    "checker_compatibility": "not_probed; inspect pinned checker separately"
+  },
+  "commands": [
+    {
+      "argv": [
+        "/Users/admin/Downloads/deepminded/elan-home/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "--version"
+      ],
+      "cwd": "/Users/admin/Downloads/deepminded/jsp-000598",
+      "log": "/Users/admin/Library/Application Support/FreeMilk/PCChats/4172EBB6-9808-45BB-B2A1-EB8231921C0E/scratchpad/lean-verify-jsp-000598-20261224/check-01/version-0.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 0.024,
+      "log_sha256": "36526a338068c343bedff5daa38fec328b4f722df1e8f0b5d026d4f0f908f3a3"
+    },
+    {
+      "argv": [
+        "/Users/admin/Downloads/deepminded/elan-home/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "env",
+        "lean",
+        "--version"
+      ],
+      "cwd": "/Users/admin/Downloads/deepminded/jsp-000598",
+      "log": "/Users/admin/Library/Application Support/FreeMilk/PCChats/4172EBB6-9808-45BB-B2A1-EB8231921C0E/scratchpad/lean-verify-jsp-000598-20261224/check-01/version-1.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 0.048,
+      "log_sha256": "20f42f897511ec814f7616bd9a193ae7504aa2f52fb05299eb752936eb77ca6e"
+    },
+    {
+      "argv": [
+        "/Users/admin/Downloads/deepminded/elan-home/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "build",
+        "+Jsp000598"
+      ],
+      "cwd": "/Users/admin/Downloads/deepminded/jsp-000598",
+      "log": "/Users/admin/Library/Application Support/FreeMilk/PCChats/4172EBB6-9808-45BB-B2A1-EB8231921C0E/scratchpad/lean-verify-jsp-000598-20261224/check-01/0000-0.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 0.149,
+      "log_sha256": "46a0a74e4f003a4ef3b259469eda69b6d911cd780bed0d24d9655eed0b819246"
+    },
+    {
+      "argv": [
+        "/Users/admin/Downloads/deepminded/elan-home/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "env",
+        "lean",
+        "/Users/admin/Downloads/deepminded/jsp-000598/Jsp000598.lean"
+      ],
+      "cwd": "/Users/admin/Downloads/deepminded/jsp-000598",
+      "log": "/Users/admin/Library/Application Support/FreeMilk/PCChats/4172EBB6-9808-45BB-B2A1-EB8231921C0E/scratchpad/lean-verify-jsp-000598-20261224/check-01/0000-1.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 1.119,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "/Users/admin/Downloads/deepminded/elan-home/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "env",
+        "lean",
+        "/Users/admin/Library/Application Support/FreeMilk/PCChats/4172EBB6-9808-45BB-B2A1-EB8231921C0E/scratchpad/lean-verify-jsp-000598-20261224/check-01/Audit0000.lean"
+      ],
+      "cwd": "/Users/admin/Downloads/deepminded/jsp-000598",
+      "log": "/Users/admin/Library/Application Support/FreeMilk/PCChats/4172EBB6-9808-45BB-B2A1-EB8231921C0E/scratchpad/lean-verify-jsp-000598-20261224/check-01/0000-2.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 0.202,
+      "log_sha256": "b974921620e73773f118aadff652b5a5292874daa5da84d888a3c4f8ef4c38f4"
+    },
+    {
+      "argv": [
+        "/Users/admin/Downloads/deepminded/elan-home/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "build",
+        "+Jsp000598"
+      ],
+      "cwd": "/Users/admin/Downloads/deepminded/jsp-000598",
+      "log": "/Users/admin/Library/Application Support/FreeMilk/PCChats/4172EBB6-9808-45BB-B2A1-EB8231921C0E/scratchpad/lean-verify-jsp-000598-20261224/check-01/0001-0.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 0.14,
+      "log_sha256": "46a0a74e4f003a4ef3b259469eda69b6d911cd780bed0d24d9655eed0b819246"
+    },
+    {
+      "argv": [
+        "/Users/admin/Downloads/deepminded/elan-home/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "env",
+        "lean",
+        "/Users/admin/Downloads/deepminded/jsp-000598/Jsp000598.lean"
+      ],
+      "cwd": "/Users/admin/Downloads/deepminded/jsp-000598",
+      "log": "/Users/admin/Library/Application Support/FreeMilk/PCChats/4172EBB6-9808-45BB-B2A1-EB8231921C0E/scratchpad/lean-verify-jsp-000598-20261224/check-01/0001-1.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 1.113,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "/Users/admin/Downloads/deepminded/elan-home/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "env",
+        "lean",
+        "/Users/admin/Library/Application Support/FreeMilk/PCChats/4172EBB6-9808-45BB-B2A1-EB8231921C0E/scratchpad/lean-verify-jsp-000598-20261224/check-01/Audit0001.lean"
+      ],
+      "cwd": "/Users/admin/Downloads/deepminded/jsp-000598",
+      "log": "/Users/admin/Library/Application Support/FreeMilk/PCChats/4172EBB6-9808-45BB-B2A1-EB8231921C0E/scratchpad/lean-verify-jsp-000598-20261224/check-01/0001-2.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 0.201,
+      "log_sha256": "37ed2f5e5a050dadca2513a9d5296a9489b96ebe09371730276dd529c2462c6c"
+    },
+    {
+      "argv": [
+        "/Users/admin/Downloads/deepminded/elan-home/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "build",
+        "+Jsp000598.AuditBridge"
+      ],
+      "cwd": "/Users/admin/Downloads/deepminded/jsp-000598",
+      "log": "/Users/admin/Library/Application Support/FreeMilk/PCChats/4172EBB6-9808-45BB-B2A1-EB8231921C0E/scratchpad/lean-verify-jsp-000598-20261224/check-01/0002-0.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 0.251,
+      "log_sha256": "b53c8bdbddf26ec0835e3f701c1e29869489efdd284341edabc0c3c3348e2710"
+    },
+    {
+      "argv": [
+        "/Users/admin/Downloads/deepminded/elan-home/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "env",
+        "lean",
+        "/Users/admin/Downloads/deepminded/jsp-000598/Jsp000598/AuditBridge.lean"
+      ],
+      "cwd": "/Users/admin/Downloads/deepminded/jsp-000598",
+      "log": "/Users/admin/Library/Application Support/FreeMilk/PCChats/4172EBB6-9808-45BB-B2A1-EB8231921C0E/scratchpad/lean-verify-jsp-000598-20261224/check-01/0002-1.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 0.208,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "/Users/admin/Downloads/deepminded/elan-home/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "env",
+        "lean",
+        "/Users/admin/Library/Application Support/FreeMilk/PCChats/4172EBB6-9808-45BB-B2A1-EB8231921C0E/scratchpad/lean-verify-jsp-000598-20261224/check-01/Audit0002.lean"
+      ],
+      "cwd": "/Users/admin/Downloads/deepminded/jsp-000598",
+      "log": "/Users/admin/Library/Application Support/FreeMilk/PCChats/4172EBB6-9808-45BB-B2A1-EB8231921C0E/scratchpad/lean-verify-jsp-000598-20261224/check-01/0002-2.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 0.199,
+      "log_sha256": "11838296c5ed979e98199012efcc37cefc7be100fb6f1a2bd77dd16ccd0b97cd"
+    }
+  ],
+  "targets": [
+    {
+      "id": "main",
+      "declaration": "Jsp000598.jsp_000598",
+      "audit_file": "/Users/admin/Library/Application Support/FreeMilk/PCChats/4172EBB6-9808-45BB-B2A1-EB8231921C0E/scratchpad/lean-verify-jsp-000598-20261224/check-01/Audit0000.lean",
+      "audit_sha256": "667bfba1bd82d3ba154b3f68b6f8393499c1bc37e111c7ddba73e8b3e30bffcc",
+      "status": "standard_axioms_only",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "commands": [
+        {
+          "argv": [
+            "/Users/admin/Downloads/deepminded/elan-home/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+            "build",
+            "+Jsp000598"
+          ],
+          "cwd": "/Users/admin/Downloads/deepminded/jsp-000598",
+          "log": "/Users/admin/Library/Application Support/FreeMilk/PCChats/4172EBB6-9808-45BB-B2A1-EB8231921C0E/scratchpad/lean-verify-jsp-000598-20261224/check-01/0000-0.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 0.149,
+          "log_sha256": "46a0a74e4f003a4ef3b259469eda69b6d911cd780bed0d24d9655eed0b819246"
+        },
+        {
+          "argv": [
+            "/Users/admin/Downloads/deepminded/elan-home/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+            "env",
+            "lean",
+            "/Users/admin/Downloads/deepminded/jsp-000598/Jsp000598.lean"
+          ],
+          "cwd": "/Users/admin/Downloads/deepminded/jsp-000598",
+          "log": "/Users/admin/Library/Application Support/FreeMilk/PCChats/4172EBB6-9808-45BB-B2A1-EB8231921C0E/scratchpad/lean-verify-jsp-000598-20261224/check-01/0000-1.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 1.119,
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "argv": [
+            "/Users/admin/Downloads/deepminded/elan-home/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+            "env",
+            "lean",
+            "/Users/admin/Library/Application Support/FreeMilk/PCChats/4172EBB6-9808-45BB-B2A1-EB8231921C0E/scratchpad/lean-verify-jsp-000598-20261224/check-01/Audit0000.lean"
+          ],
+          "cwd": "/Users/admin/Downloads/deepminded/jsp-000598",
+          "log": "/Users/admin/Library/Application Support/FreeMilk/PCChats/4172EBB6-9808-45BB-B2A1-EB8231921C0E/scratchpad/lean-verify-jsp-000598-20261224/check-01/0000-2.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 0.202,
+          "log_sha256": "b974921620e73773f118aadff652b5a5292874daa5da84d888a3c4f8ef4c38f4"
+        }
+      ]
+    },
+    {
+      "id": "counterexample",
+      "declaration": "Jsp000598.counterexample_87_88",
+      "audit_file": "/Users/admin/Library/Application Support/FreeMilk/PCChats/4172EBB6-9808-45BB-B2A1-EB8231921C0E/scratchpad/lean-verify-jsp-000598-20261224/check-01/Audit0001.lean",
+      "audit_sha256": "fc278a192291452eab8fe68c4fd0415ad1303ab76df9f4fcecd7983eb747657a",
+      "status": "standard_axioms_only",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "commands": [
+        {
+          "argv": [
+            "/Users/admin/Downloads/deepminded/elan-home/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+            "build",
+            "+Jsp000598"
+          ],
+          "cwd": "/Users/admin/Downloads/deepminded/jsp-000598",
+          "log": "/Users/admin/Library/Application Support/FreeMilk/PCChats/4172EBB6-9808-45BB-B2A1-EB8231921C0E/scratchpad/lean-verify-jsp-000598-20261224/check-01/0001-0.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 0.14,
+          "log_sha256": "46a0a74e4f003a4ef3b259469eda69b6d911cd780bed0d24d9655eed0b819246"
+        },
+        {
+          "argv": [
+            "/Users/admin/Downloads/deepminded/elan-home/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+            "env",
+            "lean",
+            "/Users/admin/Downloads/deepminded/jsp-000598/Jsp000598.lean"
+          ],
+          "cwd": "/Users/admin/Downloads/deepminded/jsp-000598",
+          "log": "/Users/admin/Library/Application Support/FreeMilk/PCChats/4172EBB6-9808-45BB-B2A1-EB8231921C0E/scratchpad/lean-verify-jsp-000598-20261224/check-01/0001-1.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 1.113,
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "argv": [
+            "/Users/admin/Downloads/deepminded/elan-home/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+            "env",
+            "lean",
+            "/Users/admin/Library/Application Support/FreeMilk/PCChats/4172EBB6-9808-45BB-B2A1-EB8231921C0E/scratchpad/lean-verify-jsp-000598-20261224/check-01/Audit0001.lean"
+          ],
+          "cwd": "/Users/admin/Downloads/deepminded/jsp-000598",
+          "log": "/Users/admin/Library/Application Support/FreeMilk/PCChats/4172EBB6-9808-45BB-B2A1-EB8231921C0E/scratchpad/lean-verify-jsp-000598-20261224/check-01/0001-2.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 0.201,
+          "log_sha256": "37ed2f5e5a050dadca2513a9d5296a9489b96ebe09371730276dd529c2462c6c"
+        }
+      ]
+    },
+    {
+      "id": "bridge",
+      "declaration": "AuditBridge.intended",
+      "audit_file": "/Users/admin/Library/Application Support/FreeMilk/PCChats/4172EBB6-9808-45BB-B2A1-EB8231921C0E/scratchpad/lean-verify-jsp-000598-20261224/check-01/Audit0002.lean",
+      "audit_sha256": "713d103a6fb6c083d624cc616bdf3bf13cd3ebaffcafd1234128f565bf3d19fc",
+      "status": "standard_axioms_only",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "commands": [
+        {
+          "argv": [
+            "/Users/admin/Downloads/deepminded/elan-home/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+            "build",
+            "+Jsp000598.AuditBridge"
+          ],
+          "cwd": "/Users/admin/Downloads/deepminded/jsp-000598",
+          "log": "/Users/admin/Library/Application Support/FreeMilk/PCChats/4172EBB6-9808-45BB-B2A1-EB8231921C0E/scratchpad/lean-verify-jsp-000598-20261224/check-01/0002-0.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 0.251,
+          "log_sha256": "b53c8bdbddf26ec0835e3f701c1e29869489efdd284341edabc0c3c3348e2710"
+        },
+        {
+          "argv": [
+            "/Users/admin/Downloads/deepminded/elan-home/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+            "env",
+            "lean",
+            "/Users/admin/Downloads/deepminded/jsp-000598/Jsp000598/AuditBridge.lean"
+          ],
+          "cwd": "/Users/admin/Downloads/deepminded/jsp-000598",
+          "log": "/Users/admin/Library/Application Support/FreeMilk/PCChats/4172EBB6-9808-45BB-B2A1-EB8231921C0E/scratchpad/lean-verify-jsp-000598-20261224/check-01/0002-1.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 0.208,
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "argv": [
+            "/Users/admin/Downloads/deepminded/elan-home/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+            "env",
+            "lean",
+            "/Users/admin/Library/Application Support/FreeMilk/PCChats/4172EBB6-9808-45BB-B2A1-EB8231921C0E/scratchpad/lean-verify-jsp-000598-20261224/check-01/Audit0002.lean"
+          ],
+          "cwd": "/Users/admin/Downloads/deepminded/jsp-000598",
+          "log": "/Users/admin/Library/Application Support/FreeMilk/PCChats/4172EBB6-9808-45BB-B2A1-EB8231921C0E/scratchpad/lean-verify-jsp-000598-20261224/check-01/0002-2.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 0.199,
+          "log_sha256": "11838296c5ed979e98199012efcc37cefc7be100fb6f1a2bd77dd16ccd0b97cd"
+        }
+      ]
+    }
+  ],
+  "mechanical_status": "standard_axioms_only",
+  "tool_versions": [
+    "Lake version 5.0.0-src+5045d00 (Lean version 4.34.1)\n",
+    "Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)\n"
+  ],
+  "after": {
+    "ready_for_target_checks": true,
+    "issues": [],
+    "head": "743238e680dbad24104071429ffd6f628feb050b",
+    "git_status": "?? Audit.lean\n?? Jsp000598/AuditBridge.lean",
+    "toolchain_file": "leanprover/lean4:v4.34.1",
+    "file_sha256": {
+      "Jsp000598.lean": "07e05cbd88470274be844a04ee30bf55c28e7aeeb3ae8f3581cde00fcc85d321",
+      "Jsp000598/AuditBridge.lean": "e3c554641ba9c26ded19530e381348ffb1fd8ff1891c896301a9b6ab60350e43",
+      "lake-manifest.json": "cda354370a84a033da3ecc649c1190e65268bc1f3b56e2c29e4272a0e35b06e5",
+      "lakefile.lean": null,
+      "lakefile.toml": "80ca4958e43aff64debfc86c8d02562af3e09c3b3de71fc5a68db0f516930545",
+      "lean-toolchain": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b"
+    },
+    "manual_preconditions": [
+      "isolation and resource limits established",
+      "clean source build and trusted cache provenance recorded",
+      "actual dependency SHAs match fixed evidence",
+      "tool binaries are trusted and match the pinned toolchain",
+      "all untracked inputs and module/source mappings reviewed"
+    ],
+    "checker_compatibility": "not_probed; inspect pinned checker separately"
+  },
+  "inputs_stable": true,
+  "manifest_sha256": "890592f82395657d0cdf901530ee3b74a3d19a7c132d709dd194d8108cb80a38",
+  "script_sha256": "5db45dddcb4d588bc27e7c7161fbca5cedaa3e73e1c40843d21f5a214323cd07",
+  "exit_code": 0
+}
